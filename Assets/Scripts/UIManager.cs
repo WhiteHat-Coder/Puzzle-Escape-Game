@@ -5,6 +5,7 @@ public class UIManager : MonoBehaviour
 {
     public static UIManager instance;
     public GameObject handCursorTexture;
+    public GameObject backImage;
 
     private void Awake()
     {
@@ -21,6 +22,11 @@ public class UIManager : MonoBehaviour
     public void SetHandCursor(bool isHand)
     {
         handCursorTexture.gameObject.SetActive(isHand);
+    }
+
+    public void SetBackImage(bool isHand)
+    {
+        backImage.gameObject.SetActive(isHand);
     }
 
 
